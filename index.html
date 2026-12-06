@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pushti Energy — Precision Solar PV Ribbon &amp; Busbar Manufacturer</title>
+  <meta name="description" content="Pushti Energy delivers precision-engineered Flat Ribbon, Round MBB Ribbon, and Busbar solutions for solar module manufacturers across India and globally.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo-dark.webp" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items">
+        <span class="topbar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          A/25, Swagat Industrial Park, Bakrol, Ahmedabad, Gujarat 382430
+        </span>
+      </div>
+      <div class="topbar-items">
+        <a href="tel:+918849650620" class="topbar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          INDIA: +91 8849650620
+        </a>
+        <a href="mailto:sales@pushtienergy.com" class="topbar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          sales@pushtienergy.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Pushti Energy Home">
+        <img src="assets/logo-dark.webp" alt="Pushti Energy Logo">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <div class="nav-dropdown">
+          <a href="#products" class="nav-link" aria-haspopup="true">
+            Products
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="flat-ribbon.html" class="dropdown-item" role="menuitem">
+              <strong>Flat Ribbon</strong>
+              <span>0.30–2.00 mm width · Cell interconnect</span>
+            </a>
+            <a href="round-ribbon.html" class="dropdown-item" role="menuitem">
+              <strong>Round Ribbon (MBB)</strong>
+              <span>0.11–0.40 mm Ø · Multi-busbar wire</span>
+            </a>
+            <a href="busbar.html" class="dropdown-item" role="menuitem">
+              <strong>Busbar Ribbon</strong>
+              <span>3.00–8.00 mm width · Junction box feed</span>
+            </a>
+          </div>
+        </div>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--primary btn--sm" data-open-rfq>
+          Request Sample
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+        <button type="button" id="mobileMenuToggle" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="mobile-nav-list">
+        <a href="index.html" class="mobile-nav-link is-active">Home</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <span class="mobile-nav-link" style="color:var(--ink-500);font-size:0.8rem;text-transform:uppercase;">Products</span>
+        <div class="mobile-sublinks">
+          <a href="flat-ribbon.html" class="mobile-nav-link">Flat Ribbon</a>
+          <a href="round-ribbon.html" class="mobile-nav-link">Round Ribbon (MBB)</a>
+          <a href="busbar.html" class="mobile-nav-link">Busbar</a>
+        </div>
+        <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+        <button type="button" class="btn btn--primary" style="margin-top:12px;width:100%;" data-open-rfq>Request Sample / Quote</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow eyebrow--dark">
+            <span class="eyebrow-dot"></span>
+            Precision PV Interconnect Engineering
+          </span>
+          <h1 class="hero-title">
+            The Power Behind <span class="accent">Every Connection</span>
+          </h1>
+          <p class="hero-desc">
+            Pushti Energy manufactures precision-engineered Flat, Round MBB, and Busbar PV ribbons from oxygen-free copper (Cu-OF) — built for consistent solderability, low resistivity, and high-yield solar module manufacturing.
+          </p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn--primary">
+              Explore Products
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn--outline-light" data-open-rfq>
+              Request Technical Sample
+            </button>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>Cu-OF</strong>
+              <span>1.707 × 10⁻⁸ Ω·mm² Base Copper</span>
+            </div>
+            <div class="metric-item">
+              <strong>16–30 µm</strong>
+              <span>Uniform Tin &amp; Silver Alloy Coating</span>
+            </div>
+            <div class="metric-item">
+              <strong>≤ 2.2×10⁻⁸</strong>
+              <span>Ω·m Max Ribbon Resistivity @ 20°C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-bobbin-stage">
+              <img src="assets/hero-bobbin.webp" alt="Pushti Energy Precision Solar PV Ribbon Spool">
+            </div>
+            <div class="hero-floating-tag">
+              <span class="hero-tag-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                Leaded &amp; RoHS Lead-Free
+              </span>
+              <span class="hero-tag-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                HW-160 · PCK160 · DIN200 Spools
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Certification Bar -->
+    <section class="trust-strip" aria-label="Certifications and Manufacturing Standards">
+      <div class="container trust-inner">
+        <p class="trust-label">Certified Quality &amp; Indian Manufacturing Standards</p>
+        <div class="trust-badges">
+          <div class="cert-pill">
+            <img src="assets/badge-1.webp" alt="TÜV SÜD Certified">
+            <div>
+              <strong>TÜV SÜD</strong>
+              <span>Tested Quality Assurance</span>
+            </div>
+          </div>
+          <div class="cert-pill">
+            <img src="assets/badge-2.webp" alt="Make in India">
+            <div>
+              <strong>Make in India</strong>
+              <span>Ahmedabad Manufacturing</span>
+            </div>
+          </div>
+          <div class="cert-pill">
+            <img src="assets/badge-3.webp" alt="RoHS Compliant">
+            <div>
+              <strong>RoHS Compliant</strong>
+              <span>Lead-Free Alloy Options</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Why Module Makers Choose Us</span>
+          <h2 class="section-title">Engineered for High-Throughput Solar Stringing</h2>
+          <p class="section-subtitle">
+            Strict metallurgical quality control, low camber tolerances, and a streamlined supply chain keep your stringers running without micro-cracks or downtime.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>
+              We use high-purity oxygen-free copper (Cu-OF, 8.96 g/cm³) with tightly controlled coating thickness and yield strength to prevent cell bowing and solder fatigue.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Latest MBB Technology</h3>
+            <p>
+              From ultra-fine 0.11 mm round MBB wires to 8.00 mm busbars, our ribbons reduce optical shading losses and maximize internal light reflection for higher wattage output.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Customer First</h3>
+            <p>
+              Custom alloy formulations, multiple spool formats (HW-160, PCK160, PCK160A, 10S, DIN200), and responsive engineering support from our Ahmedabad facility.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Portfolio -->
+    <section id="products" class="section section--alt">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Product Portfolio</span>
+          <h2 class="section-title">PV Interconnect &amp; Busbar Solutions</h2>
+          <p class="section-subtitle">
+            Precision-slit, annealed, and tin-alloy coated copper ribbons calibrated for automatic high-speed tabbing &amp; stringing equipment.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Flat Ribbon -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">CELL INTERCONNECT</span>
+              <img src="assets/flat-ribbon-orig.webp" alt="Pushti Energy Flat PV Ribbon Spools">
+            </div>
+            <div class="product-body">
+              <h3>Flat Ribbon</h3>
+              <p>
+                Thin, flexible tin or silver-alloy coated ribbon soldered to the front and back of solar cells to form reliable series connections.
+              </p>
+              <div class="spec-mini-list">
+                <div class="spec-mini-row"><span>Width Range</span><strong>0.30 – 2.00 mm</strong></div>
+                <div class="spec-mini-row"><span>Thickness</span><strong>0.10 – 0.35 mm</strong></div>
+                <div class="spec-mini-row"><span>Standard Coating</span><strong>16 – 25 µm (1 side)</strong></div>
+              </div>
+              <div class="product-footer">
+                <a href="flat-ribbon.html" class="btn btn--indigo btn--sm">View Full Specs</a>
+                <button type="button" class="btn btn--outline-dark btn--sm" data-open-rfq data-product-preset="Flat Ribbon">Sample</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Round Ribbon -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">MBB WIRE</span>
+              <img src="assets/round-ribbon-orig.webp" alt="Pushti Energy Round MBB PV Ribbon Spools">
+            </div>
+            <div class="product-body">
+              <h3>Round Ribbon</h3>
+              <p>
+                Circular cross-section wire for Multi-Busbar (MBB) solar cells that reduces shading losses and improves internal light reflection.
+              </p>
+              <div class="spec-mini-list">
+                <div class="spec-mini-row"><span>Diameter Range</span><strong>0.11 – 0.40 mm</strong></div>
+                <div class="spec-mini-row"><span>Standard Coating</span><strong>30 µm (overall)</strong></div>
+                <div class="spec-mini-row"><span>Yield Strength</span><strong>55 – 75 N/mm²</strong></div>
+              </div>
+              <div class="product-footer">
+                <a href="round-ribbon.html" class="btn btn--indigo btn--sm">View Full Specs</a>
+                <button type="button" class="btn btn--outline-dark btn--sm" data-open-rfq data-product-preset="Round Ribbon (MBB)">Sample</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Busbar -->
+          <article class="product-card">
+            <div class="product-media">
+              <span class="product-badge">PERIMETER FEED</span>
+              <img src="assets/busbar-orig.webp" alt="Pushti Energy Solar Busbar Ribbon Spool">
+            </div>
+            <div class="product-body">
+              <h3>Busbar</h3>
+              <p>
+                Wide, high-ampacity interconnect strip connecting module perimeter strings to carry total generated current to the junction box.
+              </p>
+              <div class="spec-mini-list">
+                <div class="spec-mini-row"><span>Width Range</span><strong>3.00 – 8.00 mm</strong></div>
+                <div class="spec-mini-row"><span>Thickness</span><strong>0.10 – 0.40 mm</strong></div>
+                <div class="spec-mini-row"><span>Standard Coating</span><strong>16 – 25 µm (1 side)</strong></div>
+              </div>
+              <div class="product-footer">
+                <a href="busbar.html" class="btn btn--indigo btn--sm">View Full Specs</a>
+                <button type="button" class="btn btn--outline-dark btn--sm" data-open-rfq data-product-preset="Busbar">Sample</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Technical Spec Explorer -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--dark"><span class="eyebrow-dot"></span>Interactive Engineering Datasheet</span>
+          <h2 class="section-title">Compare Ribbon Geometry &amp; Coating Alloys</h2>
+          <p class="section-subtitle">
+            Switch between product profiles and Leaded vs. RoHS Lead-Free solder alloys to verify mechanical, electrical, and spool parameters in real time.
+          </p>
+        </div>
+
+        <div id="specExplorer" class="explorer-shell">
+          <div class="explorer-tabs" role="tablist" aria-label="Select PV Ribbon Product">
+            <button type="button" class="tab-btn is-active" data-product-tab="flat">Flat Ribbon</button>
+            <button type="button" class="tab-btn" data-product-tab="round">Round Ribbon (MBB)</button>
+            <button type="button" class="tab-btn" data-product-tab="busbar">Busbar</button>
+          </div>
+
+          <div class="explorer-grid">
+            <div class="diagram-panel">
+              <div class="diagram-panel-title">Cross-Section &amp; Coating Schematic</div>
+              <div id="expSvgWrap" class="diagram-svg-wrap"></div>
+
+              <div class="diagram-panel-title" style="margin-top:6px;">Available Solder Coating Alloys</div>
+              <div class="alloy-toggle-group">
+                <button type="button" class="alloy-pill-btn is-active" data-coating-tab="leaded">Leaded Coatings</button>
+                <button type="button" class="alloy-pill-btn is-rohs" data-coating-tab="rohs">RoHS Lead-Free</button>
+              </div>
+              <div id="expAlloyChips" class="alloy-chips"></div>
+
+              <div class="diagram-panel-title" style="margin-top:22px;">Packing Spool Formats</div>
+              <div class="spool-chips">
+                <span class="spool-chip">HW-160 (Bioconical)</span>
+                <span class="spool-chip">PCK160</span>
+                <span class="spool-chip">PCK160A</span>
+                <span class="spool-chip">10S (Cylindrical)</span>
+                <span class="spool-chip">DIN200</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 id="expTitle" style="font-size:1.65rem;margin-bottom:8px;">Flat PV Interconnect Ribbon</h3>
+              <p id="expSubtitle" style="color:#cbd5e1;margin-bottom:20px;"></p>
+
+              <table class="spec-table-dark">
+                <tbody>
+                  <tr><th id="expDimLabel">Width × Thickness</th><td id="expDimVal"></td></tr>
+                  <tr><th>Standard Coating</th><td id="expCoatVal"></td></tr>
+                  <tr><th>Elongation</th><td id="expElongVal"></td></tr>
+                  <tr><th>Yield Strength</th><td id="expYieldVal"></td></tr>
+                  <tr><th>Tensile Strength</th><td id="expTensileVal"></td></tr>
+                  <tr><th>Camber Rate</th><td id="expCamberVal"></td></tr>
+                  <tr><th>Resistivity</th><td id="expResistVal"></td></tr>
+                  <tr><th>Base Metal Grade</th><td>Cu-OF (8.96 g/cm³ · 1.707×10⁻⁸ Ω·mm²)</td></tr>
+                </tbody>
+              </table>
+
+              <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;">
+                <a id="expDetailLink" href="flat-ribbon.html" class="btn btn--primary">Open Full Product Datasheet</a>
+                <button type="button" class="btn btn--outline-light" data-open-rfq>Request Spool Sample</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solar Module Compatibility -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Module Architecture Compatibility</span>
+          <h2 class="section-title">Built for Every Solar PV Cell Technology</h2>
+          <p class="section-subtitle">
+            Whether your line manufactures standard utility panels or next-generation flexible and architectural modules, we match alloy melting point and yield strength to your cell chemistry.
+          </p>
+        </div>
+
+        <div class="modules-grid">
+          <div class="module-chip-card">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+            <strong>Polycrystalline</strong>
+            <span>Standard &amp; utility arrays</span>
+          </div>
+          <div class="module-chip-card">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"/></svg>
+            <strong>Monocrystalline</strong>
+            <span>High-efficiency silicon</span>
+          </div>
+          <div class="module-chip-card">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <strong>Mono-PERC</strong>
+            <span>Rear passivation ready</span>
+          </div>
+          <div class="module-chip-card">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18"/><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/></svg>
+            <strong>Bifacial</strong>
+            <span>Dual-side MBB &amp; light gain</span>
+          </div>
+          <div class="module-chip-card">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/></svg>
+            <strong>BIPV</strong>
+            <span>Building-integrated PV</span>
+          </div>
+          <div class="module-chip-card">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            <strong>Flexible</strong>
+            <span>Low-stress soft annealing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Quick RFQ Section -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Get In Touch</span>
+          <h2 class="section-title">Ready to Get Started? Reach Out Today</h2>
+          <p class="section-subtitle">
+            Request custom spool samples, alloy certificates, or volume pricing directly from our Gujarat manufacturing facility.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3>Pushti Energy Facility</h3>
+            <p>Direct engineering and sales support for solar module manufacturers across India and export markets.</p>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Factory &amp; Office Address</strong>
+                <span>A/25, Swagat Industrial Park, Bakrol, Dist. Ahmedabad, Gujarat 382430</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Phone (India)</strong>
+                <a href="tel:+918849650620">+91 8849650620</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <strong>Sales Email</strong>
+                <a href="mailto:sales@pushtienergy.com">sales@pushtienergy.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3>Quick Contact &amp; Sample Form</h3>
+            <p>Share your ribbon dimensions or spool preference and our team will get back within 24 business hours.</p>
+
+            <form data-pushti-form novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="homeName">Name *</label>
+                  <input id="homeName" name="name" type="text" class="form-control" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                  <label for="homePhone">Mobile Number *</label>
+                  <input id="homePhone" name="phone" type="tel" class="form-control" placeholder="+91 98XXXXXXXX" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="homeEmail">Business Email *</label>
+                  <input id="homeEmail" name="email" type="email" class="form-control" placeholder="you@company.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="homeProduct">Product Interest</label>
+                  <select id="homeProduct" name="product" class="form-control">
+                    <option value="Flat Ribbon">Flat Ribbon (0.30–2.00 mm)</option>
+                    <option value="Round Ribbon (MBB)">Round Ribbon MBB (0.11–0.40 mm)</option>
+                    <option value="Busbar">Busbar (3.00–8.00 mm)</option>
+                    <option value="Custom Specification">Custom Specification</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="homeMessage">Specifications / Message</label>
+                <textarea id="homeMessage" name="message" class="form-control" placeholder="Include required width/diameter, alloy (e.g. Sn60Pb40 or RoHS Sn100), and spool type (HW-160 / DIN200)..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width:100%;">Send Message</button>
+              <div class="form-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-light.webp" alt="Pushti Energy" class="footer-logo">
+          <p class="footer-desc">
+            Precision-engineered Flat Ribbon, Round MBB Ribbon, and Busbar solutions built for consistent quality and reliable solar module performance.
+          </p>
+          <div class="footer-certs">
+            <div class="footer-cert-box"><img src="assets/badge-1.webp" alt="TÜV SÜD"></div>
+            <div class="footer-cert-box"><img src="assets/badge-2.webp" alt="Make in India"></div>
+            <div class="footer-cert-box"><img src="assets/badge-3.webp" alt="RoHS Compliant"></div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul class="footer-links">
+            <li><a href="flat-ribbon.html">Flat Ribbon</a></li>
+            <li><a href="round-ribbon.html">Round Ribbon (MBB)</a></li>
+            <li><a href="busbar.html">Busbar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:sales@pushtienergy.com">sales@pushtienergy.com</a>
+            </li>
+            <li>
+              <strong>Phone (India)</strong>
+              <a href="tel:+918849650620">+91 8849650620</a>
+            </li>
+            <li>
+              <strong>Address</strong>
+              A/25, Swagat Industrial Park, Bakrol, Dist. Ahmedabad, Gujarat 382430
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Pushti Energy. All rights reserved.</span>
+        <span>PV Interconnect &amp; Busbar Solutions · Ahmedabad, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sample / RFQ Modal -->
+  <div id="rfqModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="rfqModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-rfq aria-label="Close modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow" style="margin-bottom:10px;"><span class="eyebrow-dot"></span>Sample &amp; Datasheet Request</span>
+      <h3 id="rfqModalTitle" style="font-size:1.5rem;color:var(--brand-indigo);margin-bottom:6px;">Request a PV Ribbon Sample</h3>
+      <p style="color:var(--ink-500);font-size:0.92rem;margin-bottom:20px;">
+        Tell us which ribbon profile and alloy you need for stringer qualification trials.
+      </p>
+      <form data-pushti-form novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="rfqName">Full Name *</label>
+            <input id="rfqName" name="name" type="text" class="form-control" placeholder="Name" required>
+          </div>
+          <div class="form-group">
+            <label for="rfqPhone">Mobile Number *</label>
+            <input id="rfqPhone" name="phone" type="tel" class="form-control" placeholder="+91 8849650620" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="rfqEmail">Work Email *</label>
+          <input id="rfqEmail" name="email" type="email" class="form-control" placeholder="name@solarcompany.com" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="rfqProduct">Product Type</label>
+            <select id="rfqProduct" name="product" class="form-control">
+              <option value="Flat Ribbon">Flat Ribbon</option>
+              <option value="Round Ribbon (MBB)">Round Ribbon (MBB)</option>
+              <option value="Busbar">Busbar</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rfqCoating">Coating Preference</label>
+            <select id="rfqCoating" name="coating" class="form-control">
+              <option value="Leaded (Sn60Pb40 / Sn62Pb36Ag2)">Leaded (Sn60Pb40 / Sn62Pb36Ag2)</option>
+              <option value="RoHS Lead-Free (Sn100 / SnBiAg / Sn96.5Ag3.5)">RoHS Lead-Free</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="rfqMsg">Dimensions &amp; Spool Requirement</label>
+          <textarea id="rfqMsg" name="message" class="form-control" placeholder="e.g., 0.25 mm round MBB, 30 µm coating, DIN200 spool"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width:100%;">Submit Sample Request</button>
+        <div class="form-feedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
